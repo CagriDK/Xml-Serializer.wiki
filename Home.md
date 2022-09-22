@@ -16,14 +16,14 @@ Current working branch use provide:
 
 `Adding support for nested struct/classes to classes have nested objects and can be readed from serializer. `
 
-**Goal of third milestone=>** (awaiting) 
+**Goal of third milestone=>** (on the calender) 
 
 `Convert project to singleton design pattern. Develop more readable code base.`
 
-**Goal of fourth milestone=>**
+**Goal of fourth milestone=>** (on the calender) 
 
 `Create document for usage of executable. Provide a script for read text app and serialization app.`
 
-**Goal of fifth milestone=>**
+**Goal of fifth milestone=>** (on the calender) 
 
 `Develop a new application for xml serialization. `
