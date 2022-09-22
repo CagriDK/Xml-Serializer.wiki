@@ -2,7 +2,7 @@ Welcome to the Xml-Serializer wiki!
 
 **`Project Goal`**
 
-Getting started with reader app and serialize it with second app. Due to CPP has no reflection property, Adding a new object or function to class in run-time makes xml serialization for special programs is hard. My solution to this read the text convert the cpp file to objects and serialize for to usage.
+Getting started with reader app and serialize it with second app. Due to CPP has no reflection property, Adding a new object or function to class in run-time makes xml serialization for special programs is hard. My solution to this read the text convert the cpp file to objects and serialize for the usage.
 
 Version 1.0 isn't up to yet.
 
