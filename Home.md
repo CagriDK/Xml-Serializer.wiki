@@ -8,7 +8,7 @@ Version 1.0 isn't up to yet.
 
 Current working branch use provide:
 
-**Goal of first mile stone=>** (achieved)
+**Goal of first milestone=>** (achieved)
 
 `.txt/.xml /.cpp etc... type files readed. If any cpp class object defined in text. Class names,variables and types are saved to an object.`
 
