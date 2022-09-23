@@ -12,11 +12,11 @@ Current working branch use provide:
 
 `.txt/.xml /.cpp etc... type files readed. If any cpp class object defined in text. Class names,variables and types are saved to an object.`
 
-**Goal of second milestone=> (on the calender)**
+**Goal of second milestone=>** (achieved)
 
 `Adding support for nested struct/classes to classes have nested objects and can be readed from serializer. `
 
-**Goal of third milestone=>** (on the calender) 
+**Goal of third milestone=>** **(on the calender) **
 
 `Convert project to singleton design pattern. Develop more readable code base.`
 
